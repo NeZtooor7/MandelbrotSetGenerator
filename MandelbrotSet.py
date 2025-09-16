@@ -16,7 +16,7 @@ ZOOM = 1.5
 MAX_ITERATION = 2000
 SHARED_MEMORY_NAME = "shared_memory_mandelbrot"
 
-def _mandelbrot(thread_id, number_of_threads, shape_of_shm_array):
+def _mandelbrot(thread_id: int, number_of_threads: int, shape_of_shm_array: tuple):
     global SHARED_MEMORY_NAME
     global SIZE
     global CENTER
